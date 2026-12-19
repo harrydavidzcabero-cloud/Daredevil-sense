@@ -26,7 +26,7 @@ fabric_version=0.92.2+1.20.1
 EOF
 
 cat << 'EOF' > build.gradle
-plugins { id 'fabric-loom' version '1.4-SNAPSHOT' }
+plugins { id 'fabric-loom' version '1.7-SNAPSHOT' }
 version = project.mod_version
 group = project.maven_group
 base { archivesName = project.archives_base_name }
